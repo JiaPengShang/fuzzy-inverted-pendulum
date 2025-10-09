@@ -39,7 +39,7 @@ void initFuzzyRules(fuzzy_system_rec *fl) {
 // helper: set 5 trapezoids for one variable on range [-4,4]
 static inline void set5TrapzForVar(trapezoid (&mf)[MAX_NO_OF_INP_REGIONS]) {
     // NL: left shoulder
-    mf[in_nl] = init_trapz(-4.0f, -4.0f, -2.5f, -1.5f, left_trapezoid);
+    mf[in_nl] = init_trapz(-4.0f, -2.5f, -2.5f, -1.5f, left_trapezoid);
     // NS: regular trapezoid
     mf[in_ns] = init_trapz(-2.5f, -1.5f, -0.5f,  0.0f, regular_trapezoid);
     // ZE: wider center
@@ -69,11 +69,11 @@ void initFuzzySystem (fuzzy_system_rec *fl) {
     fl->no_of_outputs      = 9;
 
 
-// Composite weights (pole-first tuning)
-coefficient_A = 3.0f;  // angle
-coefficient_B = 1.5f;  // angle_dot
-coefficient_C = 0.0f;  // x
-coefficient_D = 0.0f;  // x_dot
+    // Composite weights (pole-first tuning)
+    coefficient_A = 5.0f;  // angle
+    coefficient_B = 2.5f;  // angle_dot
+    coefficient_C = 0.5f;  // x
+    coefficient_D = 0.5f;  // x_dot
 
 
     // Sugeno-0 output constants (tune later)

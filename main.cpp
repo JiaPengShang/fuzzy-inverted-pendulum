@@ -307,7 +307,7 @@ void runInvertedPendulum(){
 	//---------------------------------------------------------------
     //***************************************************************
     //Set the initial angle of the pole with respect to the vertical
-    prevState.x = 0.0;
+    prevState.x = 1.0;
 	prevState.angle = 25.0 * (3.14/180);  //initial angle  = 35 degrees
 	
 	
@@ -327,7 +327,7 @@ void runInvertedPendulum(){
     
             
             prevState.init();
-        	prevState.x = 0.0;
+        	prevState.x = 1.0;
 
 		    cout << "Enter initial angle [-60, 60], (to exit, leave it blank): ";
 		    
