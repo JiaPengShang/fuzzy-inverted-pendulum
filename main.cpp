@@ -1,6 +1,6 @@
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////
 //
-//    ARTIFICIAL INTELLIGENCE 159302
+//    FUZZY LOGIC CONTROL
 //    INVERTED PENDULUM SIMULATION
 // 
 //	  Description: Inverted pendulum simulation with fuzzy logic engine and animation functions
@@ -171,7 +171,7 @@ void drawInvertedPendulumWorld(){
 	
 	setcolor(WHITE);
 	
-	outtextxy((deviceBoundary.x1 + deviceBoundary.x2)/2, deviceBoundary.y1 - 3 * textheight("H"),"ARTIFICIAL INTELLIGENCE 159302");
+	outtextxy((deviceBoundary.x1 + deviceBoundary.x2)/2, deviceBoundary.y1 - 3 * textheight("H"),"CART-POLE BALANCING");
 
     settextstyle(SMALL_FONT, HORIZ_DIR, 7);
 	outtextxy((deviceBoundary.x1 + deviceBoundary.x2)/2, deviceBoundary.y1 - 2 * textheight("H"),"INVERTED PENDULUM");
